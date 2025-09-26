@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Crypto Dashboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <h1>Crypto Dashboard</h1>
+        <div id="userArea" class="user-area" style="display:none;">
+            <span id="userName"></span>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <aside class="card" id="authCard">
+            <h2>Login</h2>
+            <input id="username" placeholder="username" />
+            <input id="password" placeholder="password" type="password" />
+            <button id="loginBtn">Login</button>
+            <div id="loginMsg" class="muted"></div>
+        </aside>
+
+        <section class="card controls" id="controls" style="display:none;">
+            <h2>Subscriptions</h2>
+            <p class="muted">Enter Cryptocurrency Symbols (comma separated)</p>
+            <div class="row">
+                <input id="symbolsInput" value="bitcoin,ethereum,litecoin" />
+                <button id="subBtn">Subscribe</button>
+            </div>
+
+            <h3>Create Alert</h3>
+            <div class="row">
+                <input id="alertSymbol" value="bitcoin" />
+                <select id="alertCond">
+                    <option value="gt">Greater</option>
+                    <option value="lt">Less</option>
+                </select>
+                <input id="alertThreshold" type="number" placeholder="USD" />
+            </div>
+            <button id="createAlertBtn">Create Alert</button>
+            <div id="alertMsg" class="muted"></div>
+        </section>
+
+        <section class="card live" id="output" style="display:none;">
+            <h2>Live Prices</h2>
+            <h6 class="muted">Refreshes every 15 seconds...</h6>
+            <div id="prices">Waiting for data...</div>
+        </section>
+    </main>
+
+    <script type="module" src="./dist/main.js"></script>
+</body>
+
+</html>
