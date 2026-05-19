@@ -4,7 +4,7 @@ This project implements a real-time cryptocurrency price monitoring and alerting
 
 ---
 
-## 🚀 Features
+## Features
 - **Real-Time Monitoring**: Fetch live cryptocurrency prices and continuously update them in real-time.
 - **Alerting System**: Users can set price-based alerts (greater than/less than a threshold). Real-time alerts are pushed when conditions are met.
 - **Caching**: Prices are cached in Redis for efficiency, reducing API calls and handling rate limits.
@@ -13,7 +13,7 @@ This project implements a real-time cryptocurrency price monitoring and alerting
 
 ---
 
-## ⚙️ Tech Stack
+## Tech Stack
 - **Backend**: Node.js, Express, TypeScript
 - **Database**: PostgreSQL
 - **Cache**: Redis
@@ -23,7 +23,7 @@ This project implements a real-time cryptocurrency price monitoring and alerting
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 ```
 .
 ├── backend/
@@ -51,13 +51,13 @@ This project implements a real-time cryptocurrency price monitoring and alerting
 
 ---
 
-## 🔑 Environment Variables
+## Environment Variables
 A `.env.example` file is included in the repository.  
 You can copy it to `.env` and update the values as per your local setup.
 
 ---
 
-## 🛠️ Local Setup
+## Local Setup
 
 ### Backend
 ```bash
@@ -75,7 +75,7 @@ npm run dev
 
 ---
 
-## 📧 Alerts
+## Alerts
 - Users log in with seeded credentials (in PostgreSQL).
 - Alerts are tied to user IDs via JWT middleware.
 - When price conditions are met, alerts are emitted via WebSocket in real-time.
@@ -83,22 +83,19 @@ npm run dev
 
 ---
 
-## 📹 Demo Video (included in submission) showcases:
+## Demo Video (included in submission) showcases:
 - User login and subscription
 - Live price updates
 - Alert creation and triggering
 
 ---
 
-## 🧪 Testing Instructions
+## Testing Instructions
 - Login → Subscribe to coins → Create alerts → Watch real-time alerts via frontend.
 
 ---
 
-⚠️ **Note**: In this project, PostgreSQL and Redis were hosted on Railway for convenience,  
+**Note**: In this project, PostgreSQL and Redis were hosted on Railway for convenience,  
 but you can also run them locally using Docker or native installs.
 
 ---
-
-## 🧑‍💻 Author
-Built by **Kriti Shrivastav** as part of an internship assignment for **Banao Technologies**.
